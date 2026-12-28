@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- htmlaunch:enhanced:v2 -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22hsl(271%2C72%25%2C58%25)%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22hsl(301%2C72%25%2C44%25)%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22url(%23g)%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2246%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-sans-serif%2Csystem-ui%2C-apple-system%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%3EA%3C%2Ftext%3E%3C%2Fsvg%3E">
+<meta name="theme-color" content="#747b14">
+<meta name="description" content="Account Portal · LeetBoard by House of Márifà | deployed with HTMLaunch">
+<link rel="canonical" href="https://Macthesmalwa.github.io/house-of-mrif-learning-workspace/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Account Portal · LeetBoard by House of Márifà">
+<meta property="og:title" content="Account Portal · LeetBoard by House of Márifà">
+<meta property="og:description" content="Account Portal · LeetBoard by House of Márifà | deployed with HTMLaunch">
+<meta property="og:url" content="https://Macthesmalwa.github.io/house-of-mrif-learning-workspace/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://Macthesmalwa.github.io/house-of-mrif-learning-workspace/brand-logo.png">
+<meta property="og:image:alt" content="Account Portal · LeetBoard by House of Márifà">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Account Portal · LeetBoard by House of Márifà">
+<meta name="twitter:description" content="Account Portal · LeetBoard by House of Márifà | deployed with HTMLaunch">
+<meta name="twitter:image" content="https://Macthesmalwa.github.io/house-of-mrif-learning-workspace/brand-logo.png">
+<meta name="twitter:image:alt" content="Account Portal · LeetBoard by House of Márifà">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Account Portal · LeetBoard by House of Márifà</title>
+<style>*{box-sizing:border-box}
+:root{font-family:"Segoe UI",Arial,sans-serif;color:#18324b;background:#f7f5f0;line-height:1.45}
+body{margin:0}button,input,select{font:inherit}button,a,select{cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #b98c36;outline-offset:3px}
+[hidden]{display:none!important}
+.portal{min-height:100vh;display:grid;grid-template-columns:minmax(330px,44%) 1fr}
+.welcome{background:linear-gradient(145deg,#10283f,#1c4263);color:#fff;display:flex;flex-direction:column;padding:clamp(28px,5vw,78px);overflow:hidden;position:relative;isolation:isolate}
+.welcome:before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(to bottom,transparent,#000)}
+.logo-box{display:block;background:#fff;border-radius:14px;width:144px;padding:9px;box-shadow:0 6px 24px #07172830}
+.logo-box img{width:100%;display:block}
+.welcome-copy{margin-top:auto;padding-top:38px}
+.kicker{font-size:10px;font-weight:750;letter-spacing:2px;color:#e4bd72}
+.welcome h1{font-family:Georgia,serif;font-weight:500;font-size:clamp(36px,4.1vw,64px);line-height:1.08;letter-spacing:-1.9px;margin:17px 0}
+.welcome p{color:#d1dfeb;line-height:1.65;font-size:16px;max-width:380px;margin:0}
+.illustration{margin:22px auto 8px;width:100%;max-width:400px}.illustration svg{width:100%;display:block}
+.welcome-footer{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.7px;color:#d3b578;margin-top:auto;padding-top:20px}
+.welcome-footer i{width:4px;height:4px;border-radius:50%;background:#d3b578}
+.form-area{background:#faf9f6;display:grid;place-items:center;padding:32px clamp(20px,5vw,76px)}
+.form-wrap{width:min(460px,100%)}.topline{display:flex;justify-content:space-between;align-items:center;margin-bottom:25px;gap:10px}
+.back{color:#526c83;font-size:13px;text-decoration:none}.back:hover,.legal-links a:hover{text-decoration:underline}
+.preview-badge{border:1px solid #d9c9a7;color:#73541c;background:#f9efda;border-radius:20px;padding:4px 10px;font-size:11px;font-weight:700}
+.dark{color:#886324}.form-wrap h2{font-family:Georgia,serif;font-size:clamp(34px,3.5vw,46px);letter-spacing:-1.7px;font-weight:500;line-height:1.12;margin:8px 0}
+.sub{color:#5e7084;margin:0 0 20px;font-size:14px}
+.tabs{display:flex;background:#e9edf0;border-radius:11px;padding:4px;margin-bottom:18px}
+.tabs button{border:0;background:transparent;color:#526478;padding:10px;flex:1;border-radius:8px;font-weight:650}
+.tabs button[aria-pressed=true]{background:#fff;color:#173b5a;box-shadow:0 1px 5px #172e4820}
+label{display:block;font-size:13px;font-weight:650;margin:13px 0 6px}
+input:not([type=checkbox]),select{width:100%;border:1px solid #cdd8e1;border-radius:9px;padding:10px 12px;background:#fff;color:#20364d;min-height:44px}
+input::placeholder{color:#77889a}.field-hint{color:#63768b;font-size:12px;margin:6px 0 0;line-height:1.45}
+.password-wrap{position:relative}.password-wrap input{padding-right:68px}
+.password-wrap button{position:absolute;right:7px;top:5px;border:0;background:transparent;color:#355676;padding:8px;font-size:12px;font-weight:650}
+.accept{display:flex;align-items:flex-start;gap:9px;font-weight:400;line-height:1.45}
+.accept input{width:16px;height:16px;margin:3px 0;flex-shrink:0;accent-color:#173b5a}
+.submit{width:100%;border:0;background:#173b5a;color:#fff;border-radius:10px;font-weight:650;padding:13px;margin-top:18px}
+.submit:hover{background:#244c70}.submit:disabled{opacity:.6;cursor:default}
+.form-error{background:#fff0ed;color:#8b3529;padding:10px 12px;border-radius:9px;font-size:13px;margin:12px 0 0}
+.result{background:#e8f2ec;color:#285a3c;border:1px solid #c5dfce;padding:12px 14px;border-radius:10px;margin-top:13px;font-size:13px}
+.result p{margin:4px 0 0}.demo-tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px}
+.demo-tools button{background:#fff;border:1px solid #d3dce5;border-radius:8px;padding:7px 10px;color:#244766;font-size:12px;font-weight:650}
+.demo-tools span,.note,.legal-links{font-size:12px;color:#627387}
+.note{line-height:1.5;margin:13px 0 0}.legal-links{margin:10px 0 0}
+a{color:#275479}.accept a,.legal-links a{color:#275479}
+@media(max-width:800px){.portal{grid-template-columns:1fr}.welcome{padding:16px 22px;display:block}.logo-box{width:100px;padding:5px;border-radius:9px}.welcome-copy,.illustration,.welcome-footer{display:none}.form-area{padding:22px 20px 34px}.topline{margin-bottom:19px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+
+/* Account role cards */
+.role-picker{border:0;padding:0;margin:0;min-width:0}
+.role-picker legend{font-size:13px;font-weight:650;margin:0 0 8px;padding:0}
+.role-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.role-option{display:flex;align-items:center;gap:7px;min-height:44px;padding:8px 9px;border:1px solid #d5dfe6;background:#fff;border-radius:10px;color:#425970;text-align:left;font-size:12px;font-weight:650}
+.role-option svg{width:18px;height:18px;flex-shrink:0;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.role-option[aria-pressed=true]{border-color:#b78a38;background:#fbf1db;color:#76551d;box-shadow:inset 0 0 0 1px #b78a38}
+.role-option:hover{border-color:#b78a38}
+.field-hint{margin:8px 0 17px;min-height:18px}
+.details-label{border-top:1px solid #e1e5e8;padding-top:13px;margin-top:8px;font-size:11px;letter-spacing:1.3px;font-weight:700;color:#697b8c;text-transform:uppercase}
+.result a{display:inline-block;margin-top:8px;font-weight:650}
+.form-wrap{width:min(490px,100%)}
+.form-area{background:radial-gradient(ellipse at top right,#f3ead8 0%,transparent 34%),#faf9f6}
+@media(min-width:801px){
+ .welcome{position:sticky;top:0;height:100vh;min-height:520px}
+ .welcome-copy{margin-top:auto}
+ .welcome-footer{margin-top:auto}
+ .form-area{min-height:100vh}
+}
+@media(max-width:420px){.role-options{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<div class="portal">
+  <aside class="welcome" aria-label="House of Márifà">
+    <a class="logo-box" href="index.html"><img src="website-logo.png" alt="House of Márifà — House of Wisdom"></a>
+    <div class="welcome-copy">
+      <div class="kicker">LEETBOARD · SCHOOL PLATFORM</div>
+      <h1>Welcome to the<br>House of Wisdom.</h1>
+      <p>One home for learning, teaching and school communities.</p>
+    </div>
+    <div class="illustration" aria-hidden="true">
+      <svg viewBox="0 0 400 210" fill="none">
+        <defs><linearGradient id="page" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff3d6"/><stop offset="1" stop-color="#e4bd75"/></linearGradient></defs>
+        <circle cx="200" cy="96" r="80" stroke="#cba75d" stroke-opacity=".45"/>
+        <circle cx="200" cy="96" r="63" stroke="#cba75d" stroke-opacity=".3" stroke-dasharray="4 5"/>
+        <path d="M30 172h340M52 181h296" stroke="#9db6cc" stroke-opacity=".22"/>
+        <path d="m70 145 125-30 128 27-126 34z" fill="#d0a04c"/>
+        <path d="M70 145v12l127 32v-13z" fill="#936c2d"/>
+        <path d="m197 176 126-34v13l-126 34z" fill="#f0dfb9"/>
+        <path d="m88 126 108-31 119 26-119 34z" fill="#5b9d9b"/>
+        <path d="M88 126v11l108 29v-11z" fill="#357976"/>
+        <path d="m196 155 119-34v12l-119 33z" fill="#f0dfb9"/>
+        <path d="M103 74q48-17 95 12 43-33 98-29l-4 51q-50-2-95 26-47-25-95-17z" fill="#bd8c41"/>
+        <path d="M103 67q49-17 95 12 44-32 98-29l-4 51q-50-1-95 28-47-25-95-17z" fill="url(#page)"/>
+        <path d="m198 79-1 50m-81-51q36-7 68 10m-68 1q36-5 68 12m27-12q33-21 69-25m-69 36q32-20 68-25" stroke="#bb985e" stroke-width="2"/>
+        <path d="m69 62 3 7 7 3-7 3-3 7-3-7-7-3 7-3zM309 35l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#e4bd72"/>
+      </svg>
+    </div>
+    <div class="welcome-footer"><span>Learning</span><i></i><span>Teaching</span><i></i><span>Community</span></div>
+  </aside>
+  <main class="form-area">
+    <div class="form-wrap">
+      <div class="topline"><a class="back" href="index.html">← Demo workspace</a><span class="preview-badge">Preview</span></div>
+      <div class="kicker dark">ACCOUNT PORTAL</div>
+      <h2 id="heading">Welcome back</h2>
+      <p class="sub" id="subtitle">Choose your account type to explore the sign-in screen.</p>
+      <div class="tabs" aria-label="Account portal mode">
+        <button type="button" id="signin" aria-pressed="true">Sign in</button>
+        <button type="button" id="signup" aria-pressed="false">Sign up</button>
+      </div>
+      <form id="form" autocomplete="off">
+        <fieldset class="role-picker"><legend>Account type</legend><div class="role-options" id="role-options"></div></fieldset>
+        <select id="account" hidden aria-hidden="true" tabindex="-1">
+          <option>Student</option><option>Guardian</option><option>Teacher</option>
+          <option>HOD</option><option>School Admin</option><option>Main Admin</option>
+        </select>
+        <p class="field-hint" id="role-hint" aria-live="polite"></p><div class="details-label">Account details</div>
+        <div id="request-name" hidden>
+          <label for="full-name">Full name</label><input id="full-name" placeholder="Enter your full name" maxlength="100">
+        </div>
+        <div id="school-wrap">
+          <label for="school-id">School ID</label><input id="school-id" placeholder="e.g. HORIZON-001" maxlength="60">
+        </div>
+        <label for="identity" id="identity-label">Student ID</label>
+        <input id="identity" placeholder="e.g. STU-105" required maxlength="120">
+        <div id="password-wrap">
+          <label for="password">Password</label>
+          <div class="password-wrap"><input id="password" type="password" placeholder="Sample password only" required>
+          <button type="button" id="show" aria-pressed="false">Show</button></div>
+        </div>
+        <div id="confirm-wrap" hidden>
+          <label for="confirm">Confirm password</label><input id="confirm" type="password" placeholder="Sample password only">
+        </div>
+        <div id="terms-wrap" hidden>
+          <label class="accept"><input id="accept" type="checkbox"> <span>I have read the <a href="terms.html" target="_blank" rel="noopener">Terms &amp; Conditions</a> and <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy draft</a>.</span></label>
+        </div>
+        <p id="form-error" class="form-error" role="alert" hidden></p>
+        <button class="submit" id="submit" type="submit">Preview sign in →</button>
+      </form>
+      <div id="result" class="result" role="status" hidden><strong id="result-title"></strong><p id="result-text"></p><a href="index.html">Explore demo workspace →</a></div>
+      <div class="demo-tools"><button type="button" id="sample">Fill sample details</button><span>Use fictional data only</span></div>
+      <p class="note">This is a frontend preview. No accounts are accessed or created, and no details are sent.</p>
+      <p class="legal-links"><a href="terms.html">Terms &amp; Conditions</a> · <a href="privacy.html">Privacy Policy draft</a></p>
+    </div>
+  </main>
+</div>
+<script src="portal.js"></script>
+</body>
+</html>
+
+
